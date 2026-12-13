@@ -1,0 +1,31 @@
+name: Generate snake
+
+on:
+  schedule:
+    - cron: "0 3 * * *" # daily
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+jobs:
+  generate:
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      # Contribution grid eaten by a snake, in the portfolio's colours (teal accent).
+      - uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-dark.svg?color_snake=#6cc4b6&color_dots=#161b22,#1f3d39,#2f6a62,#4c9c90,#6cc4b6
+            dist/snake-light.svg?color_snake=#2a8a7c&color_dots=#ebedf0,#c4e8e2,#8fd3c8,#4fb3a4,#2a8a7c
+
+      # Publish to the "output" branch so the README can load it from raw.githubusercontent.com.
+      - uses: crazy-max/ghaction-github-pages@v5
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
