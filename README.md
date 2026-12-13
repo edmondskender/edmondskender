@@ -11,11 +11,7 @@
 
 I'm an M.Sc. Data Science student at the University of Regensburg and a working student in data science at Witt Gruppe. I work on machine learning from computer vision to NLP – and I'm open to working student roles and selected full-time opportunities.
 
-### Tools
-
-**Python** · `PyTorch` `JAX / Flax` `scikit-learn` `NumPy` `pandas` `YOLO` `OpenCV` `CUDA` `Sentence Transformers` `BERTopic` `FastAPI`<br>
-**C++** · `C++` `SystemC` `CMake`<br>
-**Platforms** · `Splunk` `PostgreSQL` `Git`
+<img src="./tools.svg" alt="Tools: Python (YOLO, OpenCV, CUDA, Flax, PyTorch, scikit-learn, NumPy, pandas, Sentence Transformers, BERTopic, HDBSCAN, FastAPI), C++ (C++, SystemC), platforms (Splunk, PostgreSQL)" width="100%">
 
 <br>
 
