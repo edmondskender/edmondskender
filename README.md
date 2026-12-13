@@ -1,59 +1,30 @@
+<a href="https://edmondskender.netlify.app">
+  <img src="./banner.svg" alt="Edmond Skender – M.Sc. Data Science, Regensburg" width="100%">
+</a>
 
-<!-- <h1 align="center">
-    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!+👋;+I'm+Edmond!;" />
-</h1>
+<p>
+  <a href="https://edmondskender.netlify.app"><b>Portfolio</b></a> ·
+  <a href="https://edmondskender.netlify.app/cv-edmond-skender.pdf">CV</a> ·
+  <a href="https://www.linkedin.com/in/edmond-skender-635807223">LinkedIn</a> ·
+  <a href="mailto:skender.edmond@gmail.com">E-Mail</a>
+</p>
 
-<div align="center">
-  <strong>Check out my <a href="https://edmondskender.github.io/my-portfolio/">GitHub Pages Portfolio</a> to see my projects and experience.</strong>
-</div> -->
+I'm an M.Sc. Data Science student at the University of Regensburg and a working student in data science at Witt Gruppe. I work on machine learning from computer vision to NLP – and I'm open to working student roles and selected full-time opportunities.
 
-<br>
+### Tools
 
-
-```cpp
-#include <iostream>
-#include <string>
-
-class Programmer {
-  std::string name;
-  std::string role;
-
-public:
-
-  Programmer() : name("Edmond Skender"), role("AI Student") {}
-
-  void sayHi() {
-    std::cout << "Thanks for dropping by, hope you find some of my work interesting." << std::endl;
-  }
-
-};
-
-int main(int argc, char* argv[]) {
-  Programmer me;
-  me.sayHi();
-
-  return 0;
-}
-```
-
- 
-
- 
-## My Skills
-<br>
-<div align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=cpp,python,pytorch,c,postgres" alt="My Skills" />
-  </a>
-</div>
+**Python** · `PyTorch` `JAX / Flax` `scikit-learn` `NumPy` `pandas` `YOLO` `OpenCV` `CUDA` `Sentence Transformers` `BERTopic` `FastAPI`<br>
+**C++** · `C++` `SystemC` `CMake`<br>
+**Platforms** · `Splunk` `PostgreSQL` `Git`
 
 <br>
 
-## How to Reach Me
-<br>
-<div align="center">
-  <p>📫 <strong>Email:</strong> <a href="mailto:edmondskender.ai@gmail.com">edmondskender.ai@gmail.com</a></p>
-  <p>💼 <strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/edmond-skender-635807223">Edmond Skender</a></p>
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/edmondskender/edmondskender/output/snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/edmondskender/edmondskender/output/snake-light.svg">
+  <img alt="Contribution grid eaten by a snake" src="https://raw.githubusercontent.com/edmondskender/edmondskender/output/snake-dark.svg" width="100%">
+</picture>
 
-</div>
+<p align="right">
+  <img src="https://komarev.com/ghpvc/?username=edmondskender&label=profile%20views&color=6cc4b6&style=flat-square" alt="Profile views">
+</p>
