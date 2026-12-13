@@ -9,9 +9,23 @@
   <a href="mailto:skender.edmond@gmail.com">E-Mail</a>
 </p>
 
-I'm an M.Sc. Data Science student at the University of Regensburg and a working student in data science at Witt Gruppe. I work on machine learning from computer vision to NLP – and I'm open to working student roles and selected full-time opportunities.
+### Hey, I'm Edmond 👋
 
-<img src="./tools.svg" alt="Tools: Python (YOLO, OpenCV, CUDA, Flax, PyTorch, scikit-learn, NumPy, pandas, Sentence Transformers, BERTopic, HDBSCAN, FastAPI), C++ (C++, SystemC), platforms (Splunk, PostgreSQL)" width="100%">
+Data science student from Regensburg. I build ML stuff and whatever else looks fun.
+
+- 🎓 studying @ Uni Regensburg
+- 💼 doing data science @ Witt Gruppe
+- 🌱 currently learning: statistical learning theory – the math behind ML models
+- 🤝 got an idea or a project? Let's build it together!
+
+### 🛠️ Tech Stack
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python,pytorch,sklearn,opencv,fastapi,cpp,c,postgres,astro,netlify,linux,git,github,vscode&theme=light&perline=14">
+  <img alt="Python, PyTorch, scikit-learn, OpenCV, FastAPI, C++, C, PostgreSQL, Astro, Netlify, Linux, Git, GitHub, VS Code" src="https://skillicons.dev/icons?i=python,pytorch,sklearn,opencv,fastapi,cpp,c,postgres,astro,netlify,linux,git,github,vscode&theme=dark&perline=14">
+</picture>
+
+also in the toolbox: `pandas` · `NumPy` · `CUDA` · `YOLO` · `Flax` · `Sentence Transformers` · `BERTopic` · `SystemC`
 
 <br>
 
