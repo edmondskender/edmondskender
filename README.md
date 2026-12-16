@@ -4,6 +4,11 @@
 
 ### Hi, I'm Edmond
 
+I build ML stuff and whatever else looks fun.
+
+- 🎓 studying @ Uni Regensburg
+- 💼 doing data science @ Witt Gruppe
+
 ### 🛠️ Tech Stack
 
 <p align="center">
