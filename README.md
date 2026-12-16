@@ -9,6 +9,14 @@ I build ML stuff and whatever else looks fun.
 - 🎓 studying @ Uni Regensburg
 - 💼 doing data science @ Witt Gruppe
 
+### ✊✋✌️ Can you beat my computer?
+
+I trained a hand-gesture detector and turned it into a game: play rock, paper, scissors against the computer with your webcam. It learns how you play, so don't get predictable.
+
+**[▶ Play it live](https://gesten-demo-38074801191.europe-west1.run.app)** (in German, needs a webcam) · [How I built it](https://edmondskender.netlify.app/work/rock-paper-scissors/) · [Code](https://github.com/edmondskender/endtoendml)
+
+<sub>From raw data to live demo: PyTorch, MLflow, ONNX, FastAPI, Docker, Google Cloud Run · 0.933 mAP@0.5 on people it had never seen</sub>
+
 ### 🛠️ Tech Stack
 
 <p align="center">
