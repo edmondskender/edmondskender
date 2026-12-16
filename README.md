@@ -4,15 +4,10 @@
 
 ### Hi, I'm Edmond
 
-Data science student at Uni Regensburg, doing data science at Witt Gruppe.
-Right now I'm digging into statistical learning theory: *why* ML models work, not just *that* they do.
-
-Got an idea or a project? Ping me below.
-
 ### 🛠️ Tech Stack
 
 <p align="center">
-  <img src="./stack-meme.jpg" alt="Tech stack 2022: GitHub, Stack Overflow, Vim, Linux, C++, Python. Tech stack 2026: Claude Code." width="70%">
+  <img src="./stack-meme.webp" alt="Tech stack 2022: GitHub, Stack Overflow, Vim, Linux, C++, Python. Tech stack 2026: Claude Code." width="70%">
 </p>
 
 ### 🔗 Connect With Me
