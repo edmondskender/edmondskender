@@ -12,7 +12,7 @@ I build ML stuff and whatever else looks fun.
 ### 🛠️ Tech Stack
 
 <p align="center">
-  <img src="./stack-meme.webp" alt="Tech stack 2022: GitHub, Stack Overflow, Vim, Linux, C++, Python. Tech stack 2026: Claude Code." width="100%">
+  <img src="./stack-meme.webp" alt="Tech stack 2022: GitHub, Stack Overflow, Vim, Linux, C++, Python. Tech stack 2026: Claude Code." width="85%">
 </p>
 
 ### 🔗 Connect With Me
