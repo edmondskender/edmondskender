@@ -13,6 +13,14 @@ Data science student from Regensburg. I build ML stuff and whatever else looks f
 
 ### 🛠️ Tech Stack
 
+<p align="center">
+  <img src="./stack-meme.jpg" alt="Tech stack 2022: GitHub, Stack Overflow, Vim, Linux, C++, Python. Tech stack 2026: Claude Code." width="70%">
+</p>
+
+<details>
+<summary>…okay, the real stack</summary>
+<br>
+
 <p align="left">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
@@ -25,6 +33,8 @@ Data science student from Regensburg. I build ML stuff and whatever else looks f
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
 </p>
+
+</details>
 
 ### 🔗 Connect With Me
 
