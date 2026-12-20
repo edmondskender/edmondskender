@@ -2,8 +2,6 @@
   <img src="./banner.svg" alt="Edmond Skender – M.Sc. Data Science, Regensburg" width="100%">
 </a>
 
-### Hi, I'm Edmond
-
 I build ML stuff and whatever else looks fun.
 
 - 🎓 studying @ Uni Regensburg
