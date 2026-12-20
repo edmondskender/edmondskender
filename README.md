@@ -9,6 +9,8 @@ I build ML stuff and whatever else looks fun.
 - 🎓 studying @ Uni Regensburg
 - 💼 doing data science @ Witt Gruppe
 
+---------------------------------------
+
 I trained a hand-gesture detector and turned it into a game: play rock, paper, scissors against the computer with your webcam. It learns how you play, so don't get predictable.
 
 **[▶ Play it live](https://gesten-demo-38074801191.europe-west1.run.app)** (in German, needs a webcam) · [How I built it](https://edmondskender.de/work/rock-paper-scissors/) · [Code](https://github.com/edmondskender/endtoendml)
