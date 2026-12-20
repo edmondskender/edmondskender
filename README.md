@@ -9,12 +9,6 @@ I build ML stuff and whatever else looks fun.
 - 🎓 studying @ Uni Regensburg
 - 💼 doing data science @ Witt Gruppe
 
-### ✊✋✌️ Can you beat my computer?
-
-<p align="center">
-  <a href="https://gesten-demo-38074801191.europe-west1.run.app"><img src="./rock-paper-scissors.gif" alt="One round: scissors shown to the webcam beat the computer's paper" width="85%"></a>
-</p>
-
 I trained a hand-gesture detector and turned it into a game: play rock, paper, scissors against the computer with your webcam. It learns how you play, so don't get predictable.
 
 **[▶ Play it live](https://gesten-demo-38074801191.europe-west1.run.app)** (in German, needs a webcam) · [How I built it](https://edmondskender.de/work/rock-paper-scissors/) · [Code](https://github.com/edmondskender/endtoendml)
