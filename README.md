@@ -18,7 +18,7 @@ I trained a hand-gesture detector and turned it into a game: play rock, paper, s
 ### 🛠️ Tech Stack
 
 <p align="center">
-  <img src="./stack-meme.webp" alt="Tech stack 2022: GitHub, Stack Overflow, Vim, Linux, C++, Python. Tech stack 2026: Claude Code." width="85%">
+  <img src="./stack-meme.webp" alt="Tech stack 2022: GitHub, Stack Overflow, Vim, Linux, C++, Python. Tech stack 2026: Antigravity, Copilot, OpenCode, Herdr." width="85%">
 </p>
 
 ### 🔗 Connect With Me
